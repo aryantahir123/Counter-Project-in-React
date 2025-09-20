@@ -1,0 +1,126 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .container{
+            width: 100%;
+            max-width: 600;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .box{
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            text-align: center;
+            width: 100%;
+            padding: 40px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+        }
+        .box:hover{
+            transform: translateY(-5px);
+        }
+        .box h1{
+            text-align: center;
+            font-size: 3.5rem;
+            line-height: 1.2;
+            font-weight: 700;
+            padding: 30px 0;
+            color: #e6e6e6;
+            text-shadow: 0 0 10px rgba(100, 149, 237, 0.5);
+            transition: all 0.3s ease;
+        }
+        .countervalue{
+            font-size: 4.5rem;
+            font-weight: 800;
+            margin: 20px 0;
+            color: cornflowerblue;
+            text-shadow: 0 0 15px rgba(100, 149, 237, 0.7);
+        }
+        .box button{
+            margin: 5px;
+            padding: 14px 28px;
+            border-radius: 50px;
+            border: none;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            min-width: 140px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+        .box button:hover{
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+        .box button:active{
+            transform: translateY(1px);
+        }
+        .increament{
+            background: linear-gradient(to right, #4CAF50, #2E8B57 );
+            color: white;
+        }
+        .decreament {
+            background: linear-gradient(to right, #F44336, #B22222);
+            color: white;
+        }
+        
+        .reset {
+            background: linear-gradient(to right, #FF9800, #FF8C00);
+            color: white;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .box {
+                padding: 20px;
+            }
+            
+            .counter-value {
+                font-size: 4rem;
+            }
+            
+            .box h1 {
+                font-size: 2.5rem;
+            }
+            
+            .buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .box button {
+                width: 100%;
+                max-width: 250px;
+            }
+        }
+        
+        @media (max-width: 400px) {
+            .counter-value {
+                font-size: 3.5rem;
+            }
+            
+            .box h1 {
+                font-size: 2rem;
+            }
+            
+            .box button {
+                padding: 12px 20px;
+                font-size: 1rem;
+            }
+        }
